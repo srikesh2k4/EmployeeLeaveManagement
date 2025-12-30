@@ -1,0 +1,28 @@
+# Build outputs
+bin/
+obj/
+
+# User-specific files
+appsettings.Development.json
+
+# NuGet package restore artifacts
+*.nuget.props
+*.nuget.targets
+project.assets.json
+project.nuget.cache
+project.packagespec.json
+
+# Entity Framework
+*.db
+*.db-shm
+*.db-wal
+efbundle.exe
+
+# Compiled files
+*.dll
+*.pdb
+*.exe
+
+# Project specific
+*.runtimeconfig.json
+*.deps.json
